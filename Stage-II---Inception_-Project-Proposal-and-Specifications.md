@@ -1,1 +1,1 @@
-** [Click Here for Stage II](https://github.com/CSC-315/cab-sustainable-food-options-group-3/blob/master/docs/Stage%20II%20%E2%80%93%20Inception_%20Project%20Proposal%20and%20Specifications-2.pdf)**
+[Click Here for Stage II](https://github.com/CSC-315/cab-sustainable-food-options-group-3/blob/master/docs/Stage%20II%20%E2%80%93%20Inception_%20Project%20Proposal%20and%20Specifications-2.pdf)
